@@ -15,10 +15,18 @@ const variantClass: Record<Variant, string> = {
 export const Button: React.FC<ButtonProps> = ({
   variant = 'primary',
   className,
+  disabled,
+  children,
   ...props
 }) => {
   return (
-    <button className={`${variantClass[variant]} ${className || ''}`} {...props} />
+    <button
+      disabled={disabled}
+      className={`${variantClass[variant]} ${disabled ? 'opacity-60 cursor-not-allowed' : ''} ${className || ''}`}
+      {...props}
+    >
+      {children}
+    </button>
   );
 };
 
