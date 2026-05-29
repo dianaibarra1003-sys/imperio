@@ -1,0 +1,16 @@
+node_modules
+build
+dist
+.next
+.env
+.env.local
+.env.production
+.env.development
+.git
+.gitignore
+coverage
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+README.md

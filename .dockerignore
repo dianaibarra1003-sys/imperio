@@ -1,0 +1,16 @@
+.dockerignore
+.git
+.gitignore
+node_modules
+npm-debug.log
+dist
+build
+.env
+.DS_Store
+.vscode
+.idea
+README.md
+*.md
+coverage
+.nyc_output
+Thumbs.db

@@ -1,0 +1,13 @@
+.dockerignore
+node_modules
+npm-debug.log
+dist
+build
+.git
+.gitignore
+README.md
+.env
+.DS_Store
+.vscode
+.idea
+coverage
